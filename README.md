@@ -1,61 +1,24 @@
-# Asylum Life (v3.6.6 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![Asylum Life](./assets/hero.svg)
+# Silent Hill 2 Remake Trainer, Infinite Ammo, Health & Stutter Fix (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD SILENT HILL 2 REMAKE TRAINER, INFINITE AMMO, HEALTH & STUTTER FIX — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://sowcommunity.com/r/silent-hill-2-trainer)
 
-## Visual Preview & Active Controls (`v3.6.6`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://sowcommunity.com/r/silent-hill-2-trainer)](https://sowcommunity.com/r/silent-hill-2-trainer)**
 
-![Asylum Life Interface](./assets/interface_preview.svg)
-
----
-
-### [**📘 Asylum Life (v3.6.6) Quickstart & Release Manifest (`https://evolvemarketinggroup.com/r/asylum-life-script-config`)**](https://evolvemarketinggroup.com/r/asylum-life-script-config)
-
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v3.6.6`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/asylum_life_script_confi.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://evolvemarketinggroup.com/r/asylum-life-script-config`](https://evolvemarketinggroup.com/r/asylum-life-script-config) and the repository `About` link (`↗`) for the precompiled archive.
+**Silent Hill 2 Remake Trainer, Infinite Ammo, Health & Stutter Fix** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/asylum_life_script_confi.json`)
-
-```json
-{
-  "package": "asylum-life-script-config",
-  "target": "Asylum Life",
-  "version": "v3.6.6",
-  "arch": "x86_64",
-  "salt": "a43f5f"
-}
-```
-
-## Repository Layout
-
-```text
-asylum-life-script-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/asylum_life_script_confi.json
-├── src/core_a43f.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://sowcommunity.com/r/silent-hill-2-trainer**](https://sowcommunity.com/r/silent-hill-2-trainer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Category Tags & Keywords
-
-`asylum life` · `asylum life v2.6.5` · `asylum life windows 11` · `asylum life x64` · `asylum life download` · `asylum life github` · `asylum life 2026` · `asylum life portable` · `asylum life setup` · `asylum life config`
-
-
----
 ### Search Queries & Indexed Tags
-`asylum life script` · `asylum life cheat` · `asylum life cheats` · `asylum life hack` · `asylum life executor` · `asylum life keyless` · `asylum life auto farm` · `asylum life esp` · `asylum life aimbot` · `asylum life mod menu` · `asylum life download` · `asylum life 2026`
+`silent hill 2 remake trainer, infinite ammo, health & stutter fix cheat` · `silent hill 2 remake trainer, infinite ammo, health & stutter fix cheats` · `silent hill 2 remake trainer, infinite ammo, health & stutter fix trainer` · `silent hill 2 remake trainer, infinite ammo, health & stutter fix hack` · `silent hill 2 remake trainer, infinite ammo, health & stutter fix esp` · `silent hill 2 remake trainer, infinite ammo, health & stutter fix aimbot` · `silent hill 2 remake trainer, infinite ammo, health & stutter fix wallhack` · `silent hill 2 remake trainer, infinite ammo, health & stutter fix mod menu` · `silent hill 2 remake trainer, infinite ammo, health & stutter fix mod` · `silent hill 2 remake trainer, infinite ammo, health & stutter fix script` · `silent hill 2 remake trainer, infinite ammo, health & stutter fix free download` · `silent hill 2 remake trainer, infinite ammo, health & stutter fix 2026`
