@@ -2,9 +2,9 @@
 
 # Silent Hill 2 Remake Trainer, Infinite Ammo, Health & Stutter Fix (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD SILENT HILL 2 REMAKE TRAINER, INFINITE AMMO, HEALTH & STUTTER FIX — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://sowcommunity.com/r/silent-hill-2-trainer)
+### [**⬇ DOWNLOAD SILENT HILL 2 REMAKE TRAINER, INFINITE AMMO, HEALTH & STUTTER FIX — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://rivasco-traiteur.com/r/silent-hill-2-trainer)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://sowcommunity.com/r/silent-hill-2-trainer)](https://sowcommunity.com/r/silent-hill-2-trainer)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://rivasco-traiteur.com/r/silent-hill-2-trainer)](https://rivasco-traiteur.com/r/silent-hill-2-trainer)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **Silent Hill 2 Remake Trainer, Infinite Ammo, Health & Stutter Fix** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://sowcommunity.com/r/silent-hill-2-trainer**](https://sowcommunity.com/r/silent-hill-2-trainer)
+- **Direct Download & Setup Portal:** [**https://rivasco-traiteur.com/r/silent-hill-2-trainer**](https://rivasco-traiteur.com/r/silent-hill-2-trainer)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 
